@@ -272,7 +272,8 @@ body{font-weight:400}
 @keyframes draw{to{stroke-dashoffset:0}}
 @keyframes dropIn{from{opacity:0;transform:translateY(-100%)}to{opacity:1;transform:none}}
 @keyframes heroZoom{from{transform:scale(1.18)}to{transform:scale(1)}}
-@keyframes dim{from{opacity:1;background:rgba(14,17,40,.95)}to{opacity:1}}
+/* only the color: the shorthand would drop the gradient and bring it back in one jump halfway */
+@keyframes dim{from{background-color:rgba(14,17,40,.95)}}
 @media (max-width:600px){.hero h1{letter-spacing:.1em;margin-inline-end:-.1em}}
 /* gradient per letter (a parent gradient cannot clip to animated child letters) */
 .hero h1{position:relative}
